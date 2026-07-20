@@ -1,7 +1,8 @@
 ## 👋 Greetings, I am Lun Félix! Welcome to my lair!
    🎓 Computational Mathematics undergrad @ UFMG — Brazil <br>
-   📊 Highly passionate about Software Engineering, Data, Machine Intelligence, and the positive ways tech can aid human flourishing<br>
+   💻 Highly passionate about Software Engineering, Data, Machine Intelligence, and the positive ways tech can aid human flourishing<br>
    💡Forever interested in the ways we can be use automation and computation to solve problems and better our lives.<br>
+   📚 Eternally seeking to learn and better my work; open to job opportunities and mentorship.<br>
    
 
 ## Tech Stack
